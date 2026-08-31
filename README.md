@@ -42,13 +42,6 @@ yazılım geliştirme, nesne yönelimli programlama (OOP), backend mimarisi ve m
 
 ### 📫 Benimle İletişime Geçin
 
-*(Google indekslemesi için buradaki linkler çok faydalıdır!)*
-
-
 - 📧 **E-posta:** keleklihavva@gmail.com
 
----
-
-### 📊 GitHub İstatistikleri
-![Havva Kelekli GitHub Stats](https://github-readme-stats.vercel.app/api?username=havvakelekli&hide=stars&hide_rank=true&theme=dark)
-
+...
